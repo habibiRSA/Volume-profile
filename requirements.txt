@@ -1,6 +1,0 @@
-streamlit
-yfinance
-plotly
-numpy
-pandas
-streamlit-autorefresh
