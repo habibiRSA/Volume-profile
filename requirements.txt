@@ -1,5 +1,4 @@
-streamlit
-requests
-numpy
+yfinance
 pandas
-plotly
+matplotlib
+streamlit
